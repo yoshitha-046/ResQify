@@ -1,0 +1,56 @@
+{
+  "name": "EmergencyContact",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Contact name"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "relationship": {
+      "type": "string",
+      "description": "Relationship to user"
+    },
+    "notify_on_alert": {
+      "type": "boolean",
+      "default": true
+    },
+    "call_on_alert": {
+      "type": "boolean",
+      "default": false
+    },
+    "share_location": {
+      "type": "boolean",
+      "default": true
+    },
+    "share_audio": {
+      "type": "boolean",
+      "default": false
+    },
+    "share_video": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_best_friend": {
+      "type": "boolean",
+      "default": false,
+      "description": "Best friend gets continuous live location"
+    },
+    "latitude": {
+      "type": "number",
+      "description": "Best friend's live latitude"
+    },
+    "longitude": {
+      "type": "number",
+      "description": "Best friend's live longitude"
+    }
+  },
+  "required": [
+    "name",
+    "phone",
+    "relationship"
+  ]
+}

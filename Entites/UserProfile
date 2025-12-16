@@ -1,0 +1,69 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "User's display name"
+    },
+    "character": {
+      "type": "string",
+      "enum": [
+        "bubbles",
+        "blossom",
+        "bunny",
+        "buttercup"
+      ],
+      "description": "Selected character for theme"
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "classic",
+        "minimal",
+        "compact"
+      ],
+      "description": "Selected home layout"
+    },
+    "sos_pin": {
+      "type": "string",
+      "description": "PIN to cancel SOS"
+    },
+    "home_address": {
+      "type": "string",
+      "description": "Home address"
+    },
+    "setup_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "fall_detection": {
+      "type": "boolean",
+      "default": false
+    },
+    "distress_sound": {
+      "type": "boolean",
+      "default": false
+    },
+    "low_battery_sos": {
+      "type": "boolean",
+      "default": false
+    },
+    "safety_checkins": {
+      "type": "boolean",
+      "default": false
+    },
+    "checkin_interval": {
+      "type": "number",
+      "default": 1,
+      "description": "Check-in interval in hours"
+    }
+  },
+  "required": [
+    "name",
+    "character",
+    "layout",
+    "sos_pin",
+    "home_address"
+  ]
+}
